@@ -105,6 +105,7 @@ docs/
   ticket-checklist.md          the five beats as a one-page checklist
   review-prompts.md            the reviewer roles as paste-anywhere prompts
   example-run.md               one real ticket through all five beats
+.github/workflows/             live on this repo: gate-selftest, pr-quality-gate, secret-scan
 templates/                     copy into your project
   .github/PULL_REQUEST_TEMPLATE.md
   .github/workflows/           typecheck, secret-scan (gitleaks), dependency-audit, pr-quality-gate
